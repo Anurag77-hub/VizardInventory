@@ -1,4 +1,5 @@
 # VizardInventory
- Author- Anurag Raut
+
+Author- Anurag Manoj Raut
 <br>
 This is my first Git Repository
